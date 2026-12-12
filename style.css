@@ -1,0 +1,199 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+.ust-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 12px 24px;
+    border-bottom: 1px solid #ddd;
+}
+
+.ust-menu div {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #222;
+    text-decoration: none;
+}
+
+.icerik {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.kutu {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px 25px;
+}
+
+.dar {
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.baslik {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Butonlar */
+.buton {
+    display: inline-block;
+    background-color: #e4572e;
+    color: #fff;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.buton:hover {
+    opacity: 0.85;
+}
+
+.gri {
+    background-color: #777;
+}
+
+.kirmizi {
+    background-color: #c0392b;
+}
+
+.kucuk {
+    padding: 5px 10px;
+    font-size: 13px;
+}
+
+/* Form */
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    margin-bottom: 6px;
+}
+
+form .buton {
+    margin-top: 12px;
+}
+
+/* Tablo */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #f7f7f7;
+}
+
+.islemler {
+    display: flex;
+    gap: 5px;
+}
+
+.islemler form .buton {
+    margin-top: 0;
+}
+
+/* Mesajlar */
+.mesaj {
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.basari {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.hata {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.bos {
+    text-align: center;
+    color: #777;
+    padding: 30px;
+}
+
+.uyari {
+    color: #d35400;
+    font-weight: bold;
+}
+
+.not {
+    color: #777;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+select[name="hedef"] {
+    max-width: 220px;
+}
+
+/* Koyu tema */
+body.koyu {
+    background-color: #1e1e1e;
+    color: #eee;
+}
+
+body.koyu .ust-menu,
+body.koyu .kutu {
+    background-color: #2b2b2b;
+    border-color: #444;
+}
+
+body.koyu .logo {
+    color: #eee;
+}
+
+body.koyu th {
+    background-color: #333;
+}
+
+body.koyu th,
+body.koyu td {
+    border-color: #444;
+}
+
+body.koyu input,
+body.koyu select {
+    background-color: #333;
+    color: #eee;
+    border-color: #555;
+}
